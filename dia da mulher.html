@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Feliz Dia das Mulheres ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(180deg,#0f0f1a,#1b1b35);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* ESTRELAS */
+
+.estrelas{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+background:url("https://www.transparenttextures.com/patterns/stardust.png");
+z-index:-2;
+animation:moveStars 120s linear infinite;
+opacity:0.7;
+}
+
+@keyframes moveStars{
+from{background-position:0 0}
+to{background-position:2000px 2000px}
+}
+
+/* PETALAS */
+
+.petala{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:cair linear infinite;
+opacity:0.8;
+}
+
+@keyframes cair{
+0%{
+transform:translateY(-10px) rotate(0deg);
+}
+100%{
+transform:translateY(110vh) rotate(360deg);
+}
+}
+
+/* CONTAINER */
+
+.container{
+backdrop-filter:blur(12px);
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+padding:50px;
+border-radius:25px;
+width:85%;
+max-width:750px;
+margin:80px auto;
+box-shadow:0 0 40px rgba(255,105,180,0.4);
+animation:fade 2s;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(40px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+/* TITULO */
+
+h1{
+font-size:52px;
+color:#ff69b4;
+margin-bottom:20px;
+animation:brilho 2s infinite alternate;
+}
+
+@keyframes brilho{
+from{ text-shadow:0 0 10px #ff69b4;}
+to{ text-shadow:0 0 35px #ff1493;}
+}
+
+/* TEXTO */
+
+p{
+font-size:20px;
+line-height:1.7;
+opacity:0.9;
+}
+
+/* BOTAO */
+
+button{
+margin-top:25px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff69b4;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 15px rgba(255,105,180,0.6);
+}
+
+button:hover{
+transform:scale(1.1);
+background:#ff1493;
+}
+
+/* MENSAGEM SECRETA */
+
+#extra{
+display:none;
+margin-top:25px;
+font-size:22px;
+color:#ffd1ec;
+animation:fade 1s;
+}
+
+/* CAPIVARA */
+
+.capivara{
+position:fixed;
+bottom:40px;
+width:120px;
+animation:flutuar 3s ease-in-out infinite;
+}
+
+.capivara.esq{
+left:40px;
+}
+
+.capivara.dir{
+right:40px;
+}
+
+@keyframes flutuar{
+0%{transform:translateY(0px);}
+50%{transform:translateY(-20px);}
+100%{transform:translateY(0px);}
+}
+
+/* RESPONSIVO */
+
+@media(max-width:600px){
+
+h1{
+font-size:36px;
+}
+
+p{
+font-size:18px;
+}
+
+.capivara{
+width:80px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="estrelas"></div>
+
+<!-- PETALAS -->
+<div class="petala" style="left:10%;animation-duration:10s;">🌸</div>
+<div class="petala" style="left:30%;animation-duration:12s;">🌸</div>
+<div class="petala" style="left:50%;animation-duration:9s;">🌸</div>
+<div class="petala" style="left:70%;animation-duration:11s;">🌸</div>
+<div class="petala" style="left:85%;animation-duration:13s;">🌸</div>
+
+<img class="capivara esq" src="capy_bara-removebg-preview (2).png">
+<img class="capivara dir" src="capy_bara-removebg-preview (1).png">
+
+<div class="container">
+
+<h1>🌸 Feliz Dia das Mulheres 🌸</h1>
+
+<p>
+Hoje é o dia oficial de celebrar vocês que são incríveis, fortes, inteligentes… e também as únicas pessoas capazes de estar certas numa discussão mesmo quando não estão <br></br>
+
+Mesmo a gente se conhecendo há pouco tempo, já deu pra ver que você é uma mulher muito gente boa, divertida e que merece um dia cheio de coisas boas. Então aproveita bastante seu dia, descansa e aceita os elogios… porque hoje pode!<br></br>
+
+E relaxa, prometo não zoar com você hoje… <br></br>
+</p>
+
+<button onclick="mostrar()">Clique aqui</button>
+
+<div id="extra">
+💖 Você merece um universo inteiro de coisas boas.
+</div>
+
+</div>
+
+<script>
+
+function mostrar(){
+document.getElementById("extra").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
